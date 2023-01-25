@@ -10,6 +10,17 @@ _[DRAFT] Document under development_
 
 ## Scholarships and Grants BPP
 
+# Features & User workflow
+## Unified BAP
+
+## Jobs and Internships BPP
+
+## Trainings and Courses BPP
+
+## Tutoring and Mentorship BPP
+
+## Scholarships and Grants BPP
+
 # Tech Stack
 ## Unified BAP
 
@@ -65,3 +76,24 @@ _[DRAFT] Document under development_
 
 ## Scholarships and Grants BPP
 
+# Features in the roadmap (open to contributions)
+## Unified BAP
+
+## Jobs and Internships BPP
+
+## Trainings and Courses BPP
+
+## Tutoring and Mentorship BPP
+
+## Scholarships and Grants BPP
+
+# List of contributors
+## Unified BAP
+
+## Jobs and Internships BPP
+
+## Trainings and Courses BPP
+
+## Tutoring and Mentorship BPP
+
+## Scholarships and Grants BPP
