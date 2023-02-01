@@ -1,5 +1,9 @@
 _[DRAFT] Document under development_
-# Hosted Applications
+# Hosted Applications & Open Source Codebase
+
+Please add the URLs of a running instance of the application (or apk) here.
+Also, please share the URL to the github repo containing the open source codebase of the applications.
+
 ## Unified BAP
 
 ## Jobs and Internships BPP
@@ -10,7 +14,21 @@ _[DRAFT] Document under development_
 
 ## Scholarships and Grants BPP
 
-# Features & User workflow
+
+# Application Documentation 
+
+Please add the URL to a shared document (google docs, etc.) containing the following sections (where applicable)
+
+* Introduction & version history
+* Contributors
+* Tech Stack
+* System architecture
+* Features & User workflow
+* API documentation (apart from protocol APIs) with example payloads
+* Sample JSON docs for all network requests and callbacks
+* Installation guides
+* Features in the roadmap
+
 ## Unified BAP
 
 ## Jobs and Internships BPP
@@ -21,79 +39,12 @@ _[DRAFT] Document under development_
 
 ## Scholarships and Grants BPP
 
-# Tech Stack
-## Unified BAP
 
-## Jobs and Internships BPP
 
-## Trainings and Courses BPP
 
-## Tutoring and Mentorship BPP
 
-## Scholarships and Grants BPP
 
-# API documentation
-## Unified BAP
 
-## Jobs and Internships BPP
 
-## Trainings and Courses BPP
 
-## Tutoring and Mentorship BPP
 
-## Scholarships and Grants BPP
-
-# System Design & Architecture Documentation
-## Unified BAP
-
-## Jobs and Internships BPP
-
-## Trainings and Courses BPP
-
-## Tutoring and Mentorship BPP
-
-## Scholarships and Grants BPP
-
-# Sample JSON documentation for request and response for all network calls
-## Unified BAP
-
-## Jobs and Internships BPP
-
-## Trainings and Courses BPP
-
-## Tutoring and Mentorship BPP
-
-## Scholarships and Grants BPP
-
-# Installation guides
-## Unified BAP
-
-## Jobs and Internships BPP
-
-## Trainings and Courses BPP
-
-## Tutoring and Mentorship BPP
-
-## Scholarships and Grants BPP
-
-# Features in the roadmap (open to contributions)
-## Unified BAP
-
-## Jobs and Internships BPP
-
-## Trainings and Courses BPP
-
-## Tutoring and Mentorship BPP
-
-## Scholarships and Grants BPP
-
-# List of contributors
-## Unified BAP
-
-## Jobs and Internships BPP
-
-## Trainings and Courses BPP
-
-## Tutoring and Mentorship BPP
-
-## Scholarships and Grants BPP
