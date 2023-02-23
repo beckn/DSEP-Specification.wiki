@@ -4,7 +4,7 @@
 This section contains the links to the hosted applications of the reference applications as well as the downloadable apk files for android applications where available
 
 ## Unified BAP
-The apk for the mentorship application can be found [here](https://drive.google.com/file/d/1cqlUsCquGVJzbLTfR8tGJt7GXZHU-3Sj/view?usp=share_link)
+The apk for the unified BAP can be found [here](https://drive.google.com/file/d/1cqlUsCquGVJzbLTfR8tGJt7GXZHU-3Sj/view?usp=share_link)
 
 
 ## Jobs and Internships BPP
