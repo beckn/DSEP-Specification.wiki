@@ -11,7 +11,7 @@ The apk for the unified BAP can be found [here](https://drive.google.com/file/d/
 The hosted instance of the Jobs and Internships BPP can be found [here](https://6vs8xnx5i7.execute-api.ap-south-1.amazonaws.com/dsep)
 
 ## Trainings and Courses BPP
-The hosted instance of the Jobs and Internships BPP can be found [here](https://bpp.dsep.samagra.io/)
+The hosted instance of the Trainings and Courses BPP can be found [here](https://bpp.dsep.samagra.io/)
 
 ## Tutoring and Mentorship BPP
 The apk for the mentorship application can be found [here](https://drive.google.com/file/d/1XPTgQ6w_MmttJaETklR29f1oI-KecW52/view?usp=sharing)
